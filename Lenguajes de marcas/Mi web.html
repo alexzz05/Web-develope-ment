@@ -4,12 +4,11 @@
 		<title>Mi fantástica web</title>
 		<style>/* CSS */
 			h1 {
-				color: #ffff00;
+				margin-top: 30px;
 				font-size: 40px ;
 				font-family: sans-serif;
 				/*border: 3px solid #ff00ff; ancho, estilo(solid, dashed, dotted, double, groove, ridge, outset, inset...), color */
-				border-bottom: 4px dashed #abdbe3;
-				background-color: pink;
+				border-bottom: 4px solid blue;
 			}
 			
 			p{
@@ -18,29 +17,20 @@
 			
 			h2{
 				color: blue;
+				text-decoration: underline;
 			}
 		
-			img{
-				
+			h3{
+				color: blue;
 			}
-		
+
+			h4{
+				color: blue;
+			}
+
 			a{
-				color: red;
+				color: blue;
 				text-decoration: underline blue;
-			}
-			
-			a:visited{
-				color:purple;
-			}
-			
-			a:hover{
-				background-color: yellow;
-			}
-			
-			blockquote{
-				margin-top: 0px;
-				color: white;
-				background-color: black;
 			}
 			
 			
@@ -49,59 +39,173 @@
 				justify-content: space-evenly;/*flex-start*/
 				list-style: none;/*none, square, disc*/
 				padding: 10px;
-			
+				background-color: blue;
+				
 			}
 		
-			body{
-				background-color: ;
+			header nav ul li a {
+    			color: white; 
+    			text-decoration: none;
+			}
+
+
+			header nav ul li a:hover {
+    			color: grey; /* Cambia el color cuando el ratón pase por encima */
+    			transform: translateY(5px); /* Desplaza el enlace ligeramente hacia abajo */
+			}
+
+
+			header nav ul li a {
+    			color: white; /* Cambia el color del texto de los enlaces a negro */
+    			text-decoration: none; /* Elimina el subrayado predeterminado de los enlaces */
+    			padding: 5px;
+    			transition: color 0.3s ease, transform 0.3s ease; /* Añade animación en el color y movimiento */
+			}
+
+
+			#contact {
+    			background-color: #f9f9f9; /* Light background to highlight the section */
+    			line-height: 2;
+			}
+			
+			footer{
+				margin-top: 100px;
+				margin-left: 20px;
+				border-top-color: black;
 			}
 		</style>
 	</head>
 	<body>
 		<header>
+			
 			<h1>Alex Zafra</h1>
-			<p>Estudiante de <strong>ENTI_CFGS</strong> <strong><em>Ciberseguridad</strong></em></p>
+			<p><strong><em>Cybersecurity </strong></em>student at <strong>ENTI - UB</strong> </p>
+			
 			<nav>
-			<ul>
-				<li><a href="index.html">Home</a></li>
-				<li><a href="cv.html">CV</a></li>
-				<li><a href="hobbies.html">Hobbies</a></li>
-				<li><a href="contact.html">Contacto</a></li>
-			</ul>
+				<ul>
+					<li><a href="index.html">Home</a></li>
+					<li><a href="cv.html">CV</a></li>
+					<li><a href="hobbies.html">Hobbies</a></li>
+					<li><a href="contact.html">Contact</a></li>
+				</ul>
 			</nav>
+		
 		</header>
 		
 		<main>
-			<p><img src="sistemas-creatividad.png" /></p>
+			<h2>About</h2>
+			
+			<p>I’m an IT student with a strong interest in cybersecurity, as well as experience in networking, programming, and system administration. I’m passionate about learning and tackling new challenges in the tech field. I’m looking for opportunities to apply my skills and continue growing in a dynamic professional environment.</p>
+			<p>Currently studying at <a href="https://enti.cat">ENTI</a>.</p>
 			
 			
-			<h2>Título de la sección</h2>
-			<blockquote>
-				<p>Un gran poder conlleva una gran responsabilidad<p>
-				<p><em>El tío Ben</em></p>
-			</blockquote>
-			
-			<p>Un sabio dijo: <q>Al pan pan y al vino vino</q><p>
-			
-			
-			<h3>Título de la subsección</h3>
-			<p>Contenido <strong>interesante</strong></p>
-			<p>Contenido <em>interesante</em></p>
-			<p>Contenido <strong><em>interesante</em></strong></p>
 			<!-- 
 			comentario
 			-->
-			<ul>
-				<li>Elemento <a href="https://enti.cat">lista</a></li>
-				<li>Elemento lista</li>
-				<li>Elemento lista</li>
-			</ul>
 			
-			<h4>Otra sección</h4>
+			<h2>CV</h2>
+			
+			<section id="skills">
+				<h3>SKILLS</h3>
+			
+				
+					<h4>Technical Skills</h4>
+					<ul>
+						<li><strong>Knowledge and handling of computer hardware</strong>
+							<ul>
+								<li>Assemble and disassemble computer hardware</li>
+								<li>Identify potential issues with the hardware</li>
+								<li>Detect possible hardware incompatibilities</li>
+							</ul>
+						</li>
+						<li><strong>Knowledge and handling of software and programs</strong>
+							<ul>
+								<li>Experience with programming languages</li>
+							</ul>
+						</li>
+						<li><strong>Video editing knowledge</strong></li>
+						<li><strong>Office software knowledge</strong></li>
+					</ul>
+				
+			</section>
+				
+					<h4>Social Skills</h4>
+					
+					<ul>
+						<li>Empathetic</li>
+						<li>Patient</li>
+						<li>Good listener</li>
+						<li>Committed</li>
+						<li>Responsible and perseverant</li>
+						<li>Problem solver</li>
+					</ul>
+				
+					<section id="academic-data">
+						<h3>ACADEMIC DATA</h3>
+					
+						
+							<p><b>High School in Dual Education Technology</b><p>
+							<p>Bon Salvador School</p>
+							<p><b>Higher Technician in Networked Computer Systems Management (Cybersecurity profile)</b><p></p>
+							<p>Enti UB</p>
+						
+					
+						
+							<h3>Certifications</h3>
+							
+							<ul>
+								<li><strong>Basic Hardware Concepts Certificate</strong> - Cisco Academy</li>
+								<li><strong>Basic Networking Concepts Certificate</strong> - Cisco Academy</li>
+							</ul>
+						
+			</section>
+			
+			
+			<section id="languages">
+				<h3>LANGUAGES</h3>
+			
+				
+					<p><b>Spanish and Catalan:</b></p>
+					<p>Native</p>
+				
+					<p><b>English:</b></p>
+					<p>B2</p>
+				
+			</section>
+		
+			
+			<section id="hobbies">
+				<h2>Hobbies</h2>
+			
+				<ul>
+					<li>Playing video games</li>
+					<li>Hiking</li>
+					<li>Programming</li>
+					<li>Training</li>
+					<li>Playing the piano</li>
+				</ul>
+			
+			</section>
+			
+			<section id="contact">
+				<h2>Contact</h2>
+				
+				<ul>
+					<li>alexzalu11n2005@gmail.com</li>
+					<li>+34 612 345 678</li>
+				</ul>
+
+			</section>
+			
+			
+			<!-- 
+			comentario
+			-->
+			
 		</main>
 		
 		<footer>
-			<p> Alex Zafra (c) 2005 </p>
+			<p> Alex Zafra &copy 2025 </p>
 		</footer>
 	</body>
 </html>
