@@ -54,4 +54,12 @@ margin: 0;
 > Ten esto en cuenta
 
 
+##ENLACES
+
+Esto es un enlace a [ENTI](https://enti.cat)
+
+## IMÁGENES
+
+![LOGO DE MARKDOWN](https://www.google.com/imgres?q=logo%20markdown&imgurl=https%3A%2F%2Fstatic-00.iconduck.com%2Fassets.00%2Fmarkdown-icon-2048x2048-2zsi74vy.png&imgrefurl=https%3A%2F%2Ficonduck.com%2Ficons%2F14145%2Fmarkdown&docid=wWgsJ1zrq0sb7M&tbnid=VUB9m13emQvtDM&vet=12ahUKEwiAhc68opuMAxUAAtsEHQNdIe8QM3oECBYQAA..i&w=2048&h=2048&hcb=2&ved=2ahUKEwiAhc68opuMAxUAAtsEHQNdIe8QM3oECBYQAA)
+
 
